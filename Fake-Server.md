@@ -7,6 +7,12 @@ We are currently using [Socket.io](https://socket.io/) as our means of communica
 
 ***
 
+### app.js
+The main logic for the server is found in app.js. 
+
+Here we set up a webserver running on port 3001, display our index.html page, and setup the Socket.io connection.
+***
+
 
 ### index.js
 The index.js exists to allow for easy monitoring if the server is up and running.
