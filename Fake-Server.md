@@ -1,0 +1,26 @@
+## About the Fake Server
+
+The fake server is a test server that exists to mimic the SnakeAI server, and provide the Game Viewer with realistic fake gamestates when the actual server is not running.
+
+We are currently using [Socket.io](https://socket.io/) as our means of communication between the client and the server, and [Express (v4)](https://expressjs.com/) for hosting our route HTML.
+
+
+***
+
+
+### index.js
+The index.js exists to allow for easy monitoring if the server is up and running.
+
+First we import express:
+
+`const express = require("express");`
+
+`const router = express.Router();`
+
+The we set the page to display some information:
+`
+router.get("/", (req, res) => {
+  res.send({ response: "I am alive" }).status(200);
+});`
+
+`module.exports = router;`
