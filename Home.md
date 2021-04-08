@@ -13,3 +13,17 @@ The Snake Game viewer is comprised of 3 main components: the viewer, the data-ca
 * The viewer reads information from the data-cache, and displays whatever the current gamestate is.
 
 ***
+
+## Setup
+
+As a pre-requisite you'll have to install [Node.js](https://nodejs.dev/), as well as ensure you have the following libraries through npm:
+
+[Socket.io](https://socket.io/)
+
+[Express (version 4)](https://expressjs.com/)
+
+[HTTP](https://nodejs.org/api/http.html)
+
+To run the viewer simply navigate to the main directory and run `npm start`
+
+***
