@@ -7,6 +7,19 @@ We are currently using [Socket.io](https://socket.io/) as our means of communica
 
 ***
 
+## Setup
+
+As a pre-requisite you'll have to install [Node.js](https://nodejs.dev/), as well as ensure you have the following libraries through npm:
+
+[Socket.io](https://socket.io/)
+
+[Express (version 4)](https://expressjs.com/)
+
+[HTTP](https://nodejs.org/api/http.html)
+
+To run the viewer simply navigate to the `fakeserver`directory and run `node app.js`
+
+***
 ### app.js
 The main logic for the server is found in app.js. 
 
