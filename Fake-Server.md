@@ -17,7 +17,7 @@ As a pre-requisite you'll have to install [Node.js](https://nodejs.dev/), as wel
 
 [HTTP](https://nodejs.org/api/http.html)
 
-To run the viewer simply navigate to the `fakeserver`directory and run `node app.js`
+To run the viewer simply navigate to the `fakeserver` directory and run `node app.js`
 
 ***
 ### app.js
