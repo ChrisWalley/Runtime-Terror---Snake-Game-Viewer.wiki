@@ -30,6 +30,5 @@ To run the viewer simply navigate to the main directory and run `npm start`
 
 ## Known issues
 
-At the moment you will have to use a [CORS manipulating extension](https://chrome.google.com/webstore/detail/moesif-origin-cors-change/digfbfaphojjndkpccljibejjbppifbc) in order for the page to communicate with the server. It is an issue with the header and will be fixed soon.
 
 ***
