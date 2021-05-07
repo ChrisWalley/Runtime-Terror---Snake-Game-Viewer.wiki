@@ -35,6 +35,10 @@ On the server side, we maintain a list of currently running games, as well as a 
 
 ***
 
+## UI
+The user interface was constructed to be split into 3 sections containing the division selection which selects which division the user wants to watch. It contains the viewer area where the game will be watched. In the viewer area the user can pause the game ,rewind or skip through the game where progress of the game can be seen on the integrated progress bar. The user interface also has an area for a leaderboard that shows the scores of the top players. The user interface has also been styled with a refresh look incorporating fancy graphics.
+***
+
 ## Known issues
 
 
