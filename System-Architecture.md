@@ -1,5 +1,5 @@
 # Logical View
-##### This diagram describes the user's input and the resulting communication between the server.
+##### This diagram describes the user's input and the resulting communication between the server and the client.
 
 [State Diagram](https://media-protected.taiga.io/attachments/5/0/f/0/831b76f9cc1d136c491a8cad5872d65e6cc4aa6c3932be0009d428c8467a/state-diagram.pdf?token=YJjisA%3AXDQk0ALSxOD1SjHX7JILlSo-hPu80NtmNaYaxJU5OHnt3eWtFtZ8bfJoxdZE6MYM2ftYXocKLpG1IhpaiNvZsw#_taiga-refresh=wikipage:1462248)
 
@@ -12,13 +12,13 @@
 ![Component Diagram](https://i.imgur.com/rv3RO8F.png)
 
 # Process View
-##### hey
+##### This is an in depth description of process of the communication between the client, web server and the Wits server. 
 [Sequence Diagram](https://media-protected.taiga.io/attachments/3/8/2/7/7bec8ddc04378e8497eb85bd2bedd05ce394a253ff279c2799335bb40d70/sequence-diagram.jpg?token=YJjisA%3AQtvWvKw8X19VRXss57ta_MLX2OTSbFfoEUxaz1DnwEw3z8pIpNQuHnchLjJBZoGTrQK65XcDTQWyn8jXZfUCdw#_taiga-refresh=wikipage:1462249)
 
 ![Sequence Diagram](https://i.imgur.com/YUxYL8m.jpg)
 
 # Physical View
-
+##### This is a physical representation of the component diagram.
 [Deployment Diagram](https://media-protected.taiga.io/attachments/b/1/4/a/458cf1246269dcc0404f46fe8c0e39ef4d7ddb0a8530e36d61adabf55b91/deployment-diagram.jpg?token=YJjisA%3Ao_ggC5rktaUj2mMJkICTKu-vd92znJveYbfdty9K9Cl3GAfQboXQMA6b2VogGNQ_JM_6DjY7ylQyqiY2JVD7BA#_taiga-refresh=wikipage:1462250)
 
 ![Deployment Diagram](https://i.imgur.com/T1BkL0Z.jpg)
