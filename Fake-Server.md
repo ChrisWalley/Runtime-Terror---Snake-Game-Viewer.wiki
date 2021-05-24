@@ -2,7 +2,12 @@
 
 The fake server is a test server that exists to mimic the SnakeAI server, and provide the Game Viewer with realistic fake gamestates when the actual server is not running.
 
-We are currently using [Socket.io](https://socket.io/) as our means of communication between the client and the server, and [Express (v4)](https://expressjs.com/) for hosting our route HTML.
+At the moment we are simply hosting JSON files on our github, and requesting those files and parsing the JSON on the client side. This allows for easier communication, especially for statistics testing but is difficult to set up to handle variable gamestates. This approach was chosen when we were notified that the server was now able to provide much of our statistics focused requests, and so there is little need for a database.
+
+
+# OLD:
+
+The previous server used [Socket.io](https://socket.io/) as our means of communication between the client and the server, and [Express (v4)](https://expressjs.com/) for hosting our route HTML.
 
 
 ***
