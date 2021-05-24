@@ -6,13 +6,13 @@
 ![State Diagram](https://i.imgur.com/a6UxT0S.png)
 
 # Development View
-
+##### This diagram displays the different components and how they interact with one another at a basic level.
 [Component Diagram](https://media-protected.taiga.io/attachments/a/3/1/d/f7314de6f4f6eec76867649477621813968799d733ed51c0847c676984db/component-diagram.pdf?token=YJjirw%3ADxG542-z2dvLXsJcTzacZaElyLJop3GWc3qyPoVScc0UL0SAiNg-Vy7sQUTuZWgnSyF3tXlo3VLOnmR6v-QD2Q#_taiga-refresh=wikipage:1462246)
 
 ![Component Diagram](https://i.imgur.com/rv3RO8F.png)
 
 # Process View
-
+##### hey
 [Sequence Diagram](https://media-protected.taiga.io/attachments/3/8/2/7/7bec8ddc04378e8497eb85bd2bedd05ce394a253ff279c2799335bb40d70/sequence-diagram.jpg?token=YJjisA%3AQtvWvKw8X19VRXss57ta_MLX2OTSbFfoEUxaz1DnwEw3z8pIpNQuHnchLjJBZoGTrQK65XcDTQWyn8jXZfUCdw#_taiga-refresh=wikipage:1462249)
 
 ![Sequence Diagram](https://i.imgur.com/YUxYL8m.jpg)
