@@ -5,7 +5,7 @@
 
 ![State Diagram](https://i.imgur.com/a6UxT0S.png)
 
-
+##### This diagram depicts the different classes, data and their relations.
 [Class Diagram](https://media-protected.taiga.io/attachments/5/e/4/d/db6ed8275a4cde194a03bb3cf2d40cc007e35562d135efb4b217eec4ab3d/class-diagram.png?token=YKtyDQ%3AYpLgeyzfbLmEw_g5IwezCPXaDKExngPrOprnthGHPYBSSMi88lzZ4tmugFQ1wPDCQkjOlAUm_8izdtLaXu76zg#_taiga-refresh=wikipage:1469658)
 
 ![Class Diagram](https://i.imgur.com/8DVlKMF.png)
