@@ -39,6 +39,8 @@ On the server side, we maintain a list of currently running games, as well as a 
 The user interface was designed in 3 sections: the division selection, the game viewer and the leaderboard.
 
 In the division selection the user is able to select which game (by division) they want to watch. This information feeds to the viewer in the centre, which displays the current gamestate of the game taking place in the selected division. The user is also able to interact with the viewer and can pause the game, rewind, fast-forward or skip to any past gamestate by using the buttons displayed beneath the viewer or by clicking on the interactive progress bar. Finally the leaderboard area on the left displays the rankings of all players in all divisions, and can be sorted by name, division or score.
+
+The viewer can switch between a gamestates and a statistics view, through input via the division selector, or the leaderboard interface. 
 ***
 
 ## Known issues
