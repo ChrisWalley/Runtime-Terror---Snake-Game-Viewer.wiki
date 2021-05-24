@@ -24,6 +24,8 @@ As a pre-requisite you'll have to install [Node.js](https://nodejs.dev/), as wel
 
 [HTTP](https://nodejs.org/api/http.html)
 
+[Axois](https://www.npmjs.com/package/axios)
+
 To run the viewer simply navigate to the main directory and run `npm start`
 
 ***
