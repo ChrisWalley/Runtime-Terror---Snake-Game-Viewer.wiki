@@ -16,7 +16,7 @@
 ![Component Diagram](https://i.imgur.com/rv3RO8F.png)
 
 # Process View
-
+##### This diagram shows the the server activity of a client watching a single game.
 [Activity Diagram](https://media-protected.taiga.io/attachments/c/8/5/f/fbe6b57a1706f21b9b52e86219694ae1f28f943edeceddde73f60092ed0b/activity-diagram.png?token=YKtyDQ%3AMj1dENWfMjlN89gxr_9_7-KZQJdlFWwR6lkMxsizyVbJMl6PvaeuaGOrD2QVQlAD_TE6EEOA6bDu5ml5F62t4g#_taiga-refresh=wikipage:1469657)
 
 ![Activity Diagram](https://i.imgur.com/ffbvlzJ.png)
@@ -27,13 +27,13 @@
 ![Sequence Diagram](https://i.imgur.com/YUxYL8m.jpg)
 
 # Physical View
-##### This is a physical representation of the component diagram.
+##### This is a physical representation of the hardware and software components involved.
 [Deployment Diagram](https://media-protected.taiga.io/attachments/b/1/4/a/458cf1246269dcc0404f46fe8c0e39ef4d7ddb0a8530e36d61adabf55b91/deployment-diagram.jpg?token=YJjisA%3Ao_ggC5rktaUj2mMJkICTKu-vd92znJveYbfdty9K9Cl3GAfQboXQMA6b2VogGNQ_JM_6DjY7ylQyqiY2JVD7BA#_taiga-refresh=wikipage:1462250)
 
 ![Deployment Diagram](https://i.imgur.com/T1BkL0Z.jpg)
 
 # Use Case Diagram
-
+##### This diagram depicts the different functionalities that the user can interact with.
 
 [Use Case Diagram](https://media-protected.taiga.io/attachments/5/3/9/8/b58e1fc086928c80bb0ea4158fea25cbff18e4969a1ffb9194a3d0696a0f/use-case-diagram.pdf?token=YJjirw%3ALvLnj4zhwpeLnzfn3KiUpscA2a8nlLieMXWdlXy-78oW8Y0q0wDMhx-A-a9vkrK3axtSorxLZ7YmixT7TwH_ig#_taiga-refresh=wikipage:1462247)
 
