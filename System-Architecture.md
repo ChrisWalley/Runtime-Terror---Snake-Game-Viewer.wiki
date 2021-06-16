@@ -18,8 +18,8 @@
 # Process View
 ##### This diagram shows the the server activity of a client watching a single game.
 [Activity Diagram](https://media-protected.taiga.io/attachments/c/8/5/f/fbe6b57a1706f21b9b52e86219694ae1f28f943edeceddde73f60092ed0b/activity-diagram.png?token=YKtyDQ%3AMj1dENWfMjlN89gxr_9_7-KZQJdlFWwR6lkMxsizyVbJMl6PvaeuaGOrD2QVQlAD_TE6EEOA6bDu5ml5F62t4g#_taiga-refresh=wikipage:1469657)
-
-![Activity Diagram](https://i.imgur.com/ffbvlzJ.png)
+  
+![Activity Diagram](https://ibb.co/s5T397R.png)
 
 ##### This is an in depth description of process of the communication between the client, web server and the Wits server. 
 [Sequence Diagram](https://media-protected.taiga.io/attachments/3/8/2/7/7bec8ddc04378e8497eb85bd2bedd05ce394a253ff279c2799335bb40d70/sequence-diagram.jpg?token=YJjisA%3AQtvWvKw8X19VRXss57ta_MLX2OTSbFfoEUxaz1DnwEw3z8pIpNQuHnchLjJBZoGTrQK65XcDTQWyn8jXZfUCdw#_taiga-refresh=wikipage:1462249)
