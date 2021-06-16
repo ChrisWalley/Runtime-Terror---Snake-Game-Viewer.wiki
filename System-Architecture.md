@@ -2,6 +2,7 @@
 ##### This diagram describes the user's input and the resulting communication between the server and the client.
 
 [State Diagram](https://media-protected.taiga.io/attachments/5/0/f/0/831b76f9cc1d136c491a8cad5872d65e6cc4aa6c3932be0009d428c8467a/state-diagram.pdf?token=YJjisA%3AXDQk0ALSxOD1SjHX7JILlSo-hPu80NtmNaYaxJU5OHnt3eWtFtZ8bfJoxdZE6MYM2ftYXocKLpG1IhpaiNvZsw#_taiga-refresh=wikipage:1462248)
+
 ![State Diagram](https://user-images.githubusercontent.com/86007394/122239926-a52afd00-cec1-11eb-911d-6b39b9884309.png)
 
 ##### This diagram depicts the different classes, data and their relations.
@@ -11,6 +12,7 @@
 # Development View
 ##### This diagram displays the different components and how they interact with one another at a basic level.
 [Component Diagram](https://media-protected.taiga.io/attachments/a/3/1/d/f7314de6f4f6eec76867649477621813968799d733ed51c0847c676984db/component-diagram.pdf?token=YJjirw%3ADxG542-z2dvLXsJcTzacZaElyLJop3GWc3qyPoVScc0UL0SAiNg-Vy7sQUTuZWgnSyF3tXlo3VLOnmR6v-QD2Q#_taiga-refresh=wikipage:1462246)
+
 ![Component Diagram](https://user-images.githubusercontent.com/86007394/122239698-70b74100-cec1-11eb-99de-8960cff03211.png)
 
 # Process View
@@ -27,12 +29,14 @@
 # Physical View
 ##### This is a physical representation of the hardware and software components involved.
 [Deployment Diagram](https://media-protected.taiga.io/attachments/b/1/4/a/458cf1246269dcc0404f46fe8c0e39ef4d7ddb0a8530e36d61adabf55b91/deployment-diagram.jpg?token=YJjisA%3Ao_ggC5rktaUj2mMJkICTKu-vd92znJveYbfdty9K9Cl3GAfQboXQMA6b2VogGNQ_JM_6DjY7ylQyqiY2JVD7BA#_taiga-refresh=wikipage:1462250)
+
 ![Deployment Diagram](https://user-images.githubusercontent.com/86007394/122239762-7f055d00-cec1-11eb-8c8c-7995ac6158bd.png)
 
 # Use Case Diagram
 ##### This diagram depicts the different functionalities that the user can interact with.
 
 [Use Case Diagram](https://media-protected.taiga.io/attachments/5/3/9/8/b58e1fc086928c80bb0ea4158fea25cbff18e4969a1ffb9194a3d0696a0f/use-case-diagram.pdf?token=YJjirw%3ALvLnj4zhwpeLnzfn3KiUpscA2a8nlLieMXWdlXy-78oW8Y0q0wDMhx-A-a9vkrK3axtSorxLZ7YmixT7TwH_ig#_taiga-refresh=wikipage:1462247)
+
 ![Use case diagram](https://user-images.githubusercontent.com/86007394/122240067-c25fcb80-cec1-11eb-86fd-e24669d293e4.png)
 
 
