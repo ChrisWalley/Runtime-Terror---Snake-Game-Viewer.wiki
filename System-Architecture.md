@@ -3,7 +3,7 @@
 
 [State Diagram](https://media-protected.taiga.io/attachments/5/0/f/0/831b76f9cc1d136c491a8cad5872d65e6cc4aa6c3932be0009d428c8467a/state-diagram.pdf?token=YJjisA%3AXDQk0ALSxOD1SjHX7JILlSo-hPu80NtmNaYaxJU5OHnt3eWtFtZ8bfJoxdZE6MYM2ftYXocKLpG1IhpaiNvZsw#_taiga-refresh=wikipage:1462248)
 
-![State Diagram](https://imgur.com/a/pYAi8Bh.png)
+![State Diagram](https://i.imgur.com/a6UxT0S.png)
 
 ##### This diagram depicts the different classes, data and their relations.
 [Class Diagram](https://media-protected.taiga.io/attachments/5/e/4/d/db6ed8275a4cde194a03bb3cf2d40cc007e35562d135efb4b217eec4ab3d/class-diagram.png?token=YKtyDQ%3AYpLgeyzfbLmEw_g5IwezCPXaDKExngPrOprnthGHPYBSSMi88lzZ4tmugFQ1wPDCQkjOlAUm_8izdtLaXu76zg#_taiga-refresh=wikipage:1469658)
